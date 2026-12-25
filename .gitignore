@@ -24,3 +24,7 @@ dist/
 
 # Environment variables
 .env
+# Compiled extensions
+*.so
+*.pyd
+*.dll

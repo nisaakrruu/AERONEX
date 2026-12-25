@@ -1,8 +1,6 @@
 
 #include "aeronex/core_engine.hpp"
 
-#include <iostream>
-
 namespace aeronex {
 
 CoreEngine::CoreEngine()
@@ -10,19 +8,16 @@ CoreEngine::CoreEngine()
       version_("0.1.0") {
 }
 
-void CoreEngine::initialize() const {
+const std::string& CoreEngine::project_name() const noexcept {
+    return projectName_;
+}
 
-    std::cout << "================================\n";
-    std::cout << "       AERONEX CORE ENGINE\n";
-    std::cout << "================================\n";
+const std::string& CoreEngine::version() const noexcept {
+    return version_;
+}
 
-    std::cout << "Project : " << projectName_ << '\n';
-    std::cout << "Version : " << version_ << '\n';
-
-    std::cout << "Core Status : READY\n";
-    std::cout << "Initialization successful!\n";
-
-    std::cout << "================================\n";
+std::string CoreEngine::initialize() const {
+    return "AERONEX Core Engine initialized successfully.";
 }
 
 }

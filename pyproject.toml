@@ -12,7 +12,8 @@ dependencies = []
 
 [project.optional-dependencies]
 dev = [
-    "pytest>=8.0"
+    "pytest>=8.0",
+    "pybind11>=2.13"
 ]
 
 [project.scripts]

@@ -9,7 +9,10 @@ class CoreEngine {
 public:
     CoreEngine();
 
-    void initialize() const;
+    const std::string& project_name() const noexcept;
+    const std::string& version() const noexcept;
+
+    std::string initialize() const;
 
 private:
     const std::string projectName_;
