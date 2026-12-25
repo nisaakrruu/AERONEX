@@ -5,3 +5,22 @@ __pycache__/
 build/
 dist/
 .env
+# Python packaging
+*.egg-info/
+
+# Pytest
+.pytest_cache/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Build artifacts
+build/
+dist/
+
+# Virtual environment
+.venv/
+
+# Environment variables
+.env
