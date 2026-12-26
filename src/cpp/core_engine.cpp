@@ -19,5 +19,17 @@ const std::string& CoreEngine::version() const noexcept {
 std::string CoreEngine::initialize() const {
     return "AERONEX Core Engine initialized successfully.";
 }
+double CoreEngine::sum_of_squares(
+    const std::vector<double>& values
+) const {
+
+    double result = 0.0;
+
+    for (double value : values) {
+        result += value * value;
+    }
+
+    return result;
+}
 
 }

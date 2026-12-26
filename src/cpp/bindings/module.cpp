@@ -1,5 +1,6 @@
 
 #include <pybind11/pybind11.h>
+#include <pybind11/stl.h>
 
 #include "aeronex/core_engine.hpp"
 
@@ -29,5 +30,10 @@ PYBIND11_MODULE(_aeronex_cpp, module) {
         .def(
             "initialize",
             &aeronex::CoreEngine::initialize
+        )
+
+        .def(
+            "sum_of_squares",
+            &aeronex::CoreEngine::sum_of_squares
         );
 }

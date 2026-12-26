@@ -22,3 +22,17 @@ def test_cpp_engine_initialization():
     assert result == (
         "AERONEX Core Engine initialized successfully."
     )
+def test_cpp_sum_of_squares():
+    engine = CoreEngine()
+
+    result = engine.sum_of_squares([1.0, 2.0, 3.0])
+
+    assert result == 14.0
+
+
+def test_cpp_sum_of_squares_empty():
+    engine = CoreEngine()
+
+    result = engine.sum_of_squares([])
+
+    assert result == 0.0
